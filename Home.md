@@ -12,7 +12,7 @@ To start, the plugin requires a SQL connection, used to store the islands and al
 
 ------------
 
-## Technical Aspects:
+## Technical Aspects
 
 Each player currently occupies ~32.5KB max, with each island occupying ~4MB max on the SQL / MongoDB database. This means that group islands are heavily optimized, as each player stores an Island UUID, which is then referenced to get the Island itself.
 
@@ -29,7 +29,7 @@ Islands have their own worlds, which are loaded on demand
 Servers communicate using the Plugin Messaging API, when doing any proxy <-> instance communication, or Redis when doing any proxy <-> proxy communication. The communication is done via a Packet system, that is implemented in the `shared` package
 
 ------------
-## Some thoughts:
+## Some thoughts
 SkyblockCore is incredibly difficult to develop, unlike a regular core, there is a lot of thought put into every line of code, the plugin is supposed to expect players switching across servers, proxies, players leaving mid-loading, different proxies for the same team members, all of it while handling all of the commands on the spigot side, so players on a survival server can't run skyblock commands.
 
 It might not seem like it, but this project is absolutely massive on its current state, and I'd say it's about 15% done.
@@ -44,7 +44,7 @@ If you'd like to help with the project, even as someone without any code experie
 
 ------------
 
-## Wiki content:
+## Wiki content
 
 - t
 - -t
