@@ -6,7 +6,7 @@
 
 <hr>
 
-### [Developer API](https://github.com/taggernation/SkyblockCore/wiki)
+### [Developer API](https://github.com/taggernation/SkyblockCore/wiki/Developer-API)
 
 - #### [Obtaining instance](https://github.com/taggernation/SkyblockCore/wiki/Developer-API#obtaining-instance)
 - #### [Registering custom command](https://github.com/taggernation/SkyblockCore/wiki/Developer-API#registering-custom-command)
